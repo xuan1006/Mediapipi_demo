@@ -72,7 +72,7 @@ def hand_pos_025(finger_angle):
     return ''
 
 # 模型檔案路徑
-model_path = "C:/Users/user/Documents/My_code/hand_landmarker.task"
+model_path = "C:\\Users\\user\\Documents\\Mediapipi_demo\\hand_landmarker.task"
 
 options = HandLandmarkerOptions(
     base_options=BaseOptions(model_asset_path=model_path),          #指定模型檔案

@@ -17,7 +17,7 @@ HAND_CONNECTIONS = [
 ]
 
 # 把這個檔案換成你下載好的 hand_landmarker.task[cite: 2]
-model_path = "C:/Users/user/Documents/My_code/hand_landmarker.task"
+model_path = "C:\\Users\\user\\Documents\\Mediapipi_demo\\hand_landmarker.task"
 
 options = HandLandmarkerOptions(
     base_options=BaseOptions(model_asset_path=model_path),          #告訴偵測器模型檔案放在哪裡

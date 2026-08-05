@@ -8,7 +8,7 @@ HandLandmarkerOptions = mp.tasks.vision.HandLandmarkerOptions       #手部偵�
 RunningMode = mp.tasks.vision.RunningMode                           #設定偵測模式（支援單張圖片 IMAGE、影片串流 VIDEO、或鏡頭即時串流 LIVE_STREAM）
 
 # 把這個檔案換成你下載好的 hand_landmarker.task
-model_path = "C:/Users/user/Documents/My_code/hand_landmarker.task"
+model_path = "C:\\Users\\user\\Documents\\Mediapipi_demo\\hand_landmarker.task"
 
 options = HandLandmarkerOptions(
     base_options=BaseOptions(model_asset_path=model_path),          #告訴偵測器模型檔案放在哪裡
