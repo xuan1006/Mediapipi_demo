@@ -28,7 +28,8 @@ with HandLandmarker.create_from_options(options) as landmarker:
             print("Failed to grab frame")
             break
 
-        rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)          #將 BGR 轉換成 RGB，因為 mediapipe 的模型是使用 RGB 色彩空間
+        #將 BGR 轉換成 RGB，因為 mediapipe 的模型是使用 RGB 色彩空間
+        rgb_frame = cv2.cvtColor(frame, cv2.COLOR_BGR2RGB)         
         mp_image = mp.Image(
             image_format=mp.ImageFormat.SRGB,
             data=rgb_frame

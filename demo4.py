@@ -46,6 +46,7 @@ with HandLandmarker.create_from_options(options) as landmarker:
             data=rgb_frame
         )
 
+        #取得當前的毫秒時間戳記，並呼叫 MediaPipe 偵測器對該視訊影格進行關鍵點偵測。
         timestamp_ms = int(time.time() * 1000)
         result = landmarker.detect_for_video(mp_image, timestamp_ms)
 

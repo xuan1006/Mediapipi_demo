@@ -52,14 +52,14 @@ def hand_angle(hand_):
 def hand_pos_025(finger_angle):
     f1, f2, f3, f4, f5 = finger_angle
     
-    # 判斷每隻手指是否伸直（大拇指臨界值設為 40，其餘設為 50）
+    # 判斷每隻手指是否伸直（大拇指臨界值設為 40，其餘設為 50）(填空)
     thumb_straight = f1 < 40 
     f2_straight = f2 < 50
     f3_straight = f3 < 50
     f4_straight = f4 < 50
     f5_straight = f5 < 50
 
-    # 【手勢 0】：所有手指都捲縮（握拳）
+    # 【手勢 0】：所有手指都捲縮（握拳）(以下填空)
     if not thumb_straight and not f2_straight and not f3_straight and not f4_straight and not f5_straight:
         return '石頭'
     # 【手勢 2】：只有食指和中指伸直（剪刀）
@@ -100,7 +100,7 @@ with HandLandmarker.create_from_options(options) as landmarker:
             image_format=mp.ImageFormat.SRGB,
             data=rgb_frame
         )
-
+        #取得當前的毫秒時間戳記，並呼叫 MediaPipe 偵測器對該視訊影格進行關鍵點偵測。
         timestamp_ms = int(time.time() * 1000)
         result = landmarker.detect_for_video(mp_image, timestamp_ms)
 
